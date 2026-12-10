@@ -1253,5 +1253,16 @@
       "endo"
     ],
     "notes": "Orforglipron: oral, small-molecule (non-peptide) GLP-1 receptor agonist taken once daily as a tablet, no injection; used for weight loss and type 2 diabetes; GI side effects during titration.\n\nANCHORS:\n- Ork working a blazing forge = **Orforglipron (oral non-peptide GLP-1 RA)**\n- Padlock chained to the anvil = **Once-daily oral tablet; no injection pen**\n- \"Caution: Heavy Weight\" sign = **Substantial weight loss; treats type 2 diabetes**\n- Tipped \"Upset Tummy\" bottles leaking = **GI effects: nausea, vomiting, diarrhea (mostly during titration)**\n"
+  },
+  "images/heme-onc/temozolomide.png": {
+    "title": "Temozolomide (Temodar) — Tempo's Zoo",
+    "tags": [
+      "heme-onc",
+      "pharmacology",
+      "alkylating agent",
+      "glioblastoma",
+      "pituitary"
+    ],
+    "notes": "Oral alkylating prodrug (→ MTIC) that crosses the BBB; O6-guanine methylation → futile mismatch repair → cell death; MGMT confers resistance. Used for GBM, astrocytoma, aggressive pituitary tumors/carcinoma.\n\nANCHORS:\n- Tempo zookeeper = **temozolomide**\n- Capsule ticket = **oral administration**\n- Brain-shaped gate = **crosses blood-brain barrier**\n- Green iguanas = **guanine bases**\n- MTIC methyl-stamping machine = **O6-guanine methylation (active metabolite MTIC)**\n- Broken DNA ladder + T mispair = **O6-meG:T mispair → futile mismatch repair → strand breaks, cell death**\n- Busy MGMT mechanic = **high MGMT → resistance**\n- Empty MGMT station = **low MGMT (promoter methylated) → response**\n- Butterfly exhibit = **glioblastoma**\n- Star creatures = **astrocytoma**\n- Crab in pituitary cage = **aggressive pituitary tumor / pituitary carcinoma**\n- Broken surgical tools + radiation sign = **refractory to surgery & radiation**\n- Broken bone marrow = **myelosuppression (thrombocytopenia, neutropenia, anemia)**\n- Ping-pong player in pajamas with cane = **PJP / immunosuppression**\n- Cow with liver spot = **hepatotoxicity**\n- Green-faced visitor = **nausea & vomiting**\n- 28-day calendar, 5 days highlighted = **150–200 mg/m²/day × 5 days q28d**\n- 3 calendar pages + MRI = **assess response after 3 cycles**"
   }
 }
